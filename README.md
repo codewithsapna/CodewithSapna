@@ -105,3 +105,11 @@ I'm continuously working on new projects and improving my existing ones.
 ### 📈 My Contribution Graph
 
 ![Contribution Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=codewithsapna&theme=github-compact)
+
+### 👀 Profile Visitors
+
+![Profile Views](https://komarev.com/ghpvc/?username=codewithsapna&color=blueviolet&style=flat-square)
+
+### 🏆 GitHub Trophies
+
+![GitHub Trophies](https://github-profile-trophy.screw-hand.vercel.app/?username=codewithsapna&theme=tokyonight&no-frame=true&margin-w=10)

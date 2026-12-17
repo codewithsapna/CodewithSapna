@@ -104,7 +104,7 @@ I'm continuously working on new projects and improving my existing ones.
 
 ### 📈 My Contribution Graph
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=codewithsapna&theme=tokyo-night)
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=codewithsapna&theme=github-compact)
 
 ### 👀 Profile Visitors
 

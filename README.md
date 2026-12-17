@@ -117,4 +117,3 @@ I'm continuously working on new projects and improving my existing ones.
 ---
 
 *Learning something new every day and getting better one step at a time.* 🌱
-*Learning something new every day and getting better one step at a time.* 🌱

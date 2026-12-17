@@ -108,12 +108,8 @@ I'm continuously working on new projects and improving my existing ones.
 
 ### 👀 Profile Visitors
 
-![Profile Views](https://komarev.com/ghpvc/?username=codewithsapna&color=blueviolet&style=flat-square)
+![Profile Views](https://komarev.com/ghpvc/?username=codewithsapna&color=blueviolet)
 
 ### 🏆 GitHub Trophies
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=codewithsapna&theme=tokyonight&no-frame=true)
-
----
-
-*Learning something new every day!* 🌱
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=codewithsapna&theme=tokyonight)

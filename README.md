@@ -102,9 +102,9 @@ I'm continuously working on new projects and improving my existing ones.
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=codewithsapna&theme=tokyonight)
 
-### 📈 Contribution Graph
+### 📈 My Contribution Graph
 
-![Sapna's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=codewithsapna&theme=tokyo-night)
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=codewithsapna&theme=tokyo-night&hide_border=true)
 
 ### 👀 Profile Visitors
 
@@ -112,6 +112,6 @@ I'm continuously working on new projects and improving my existing ones.
 
 ### 🏆 GitHub Trophies
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=codewithsapna&theme=tokyonight&no-frame=true&margin-w=10)
+![Trophies](https://github-profile-trophy.vercel.app/?username=codewithsapna&theme=tokyonight&no-frame=true&margin-w=10)v
 
 *Learning something new every day and getting better one step at a time.* 🌱

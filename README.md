@@ -1,1 +1,83 @@
-# SAPNASHAH010203
+# Hey, I'm Sapna Kumari! 👋
+
+🎓 Computer Science & Engineering Student  
+🏫 Government Engineering College, Jehanabad  
+🔐 Specialization: Cyber Security
+
+I'm a Computer Science student who enjoys learning about technology, writing code and finding solutions to different problems.
+
+I started exploring programming because I wanted to understand how things work behind the scenes. Since then, I've been learning different technologies, working on projects and improving my problem-solving skills.
+
+I'm particularly interested in Cyber Security, Artificial Intelligence and Software Development. I enjoy trying new things, making projects and learning from the mistakes I make along the way.
+
+### 👩‍💻 About Me
+
+- 🎓 Currently pursuing B.Tech in Computer Science & Engineering.
+- 🔐 Interested in Cyber Security and ethical hacking.
+- 💻 Practicing Data Structures and Algorithms.
+- 🌐 Learning Web Development.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🛠️ Enjoy building projects and experimenting with new technologies.
+- 📚 Always trying to improve my technical and problem-solving skills.
+
+### 💻 Languages & Technologies
+
+- C
+- C++
+- Python
+- Java
+- HTML
+- CSS
+- JavaScript
+- MongoDB
+- MySQL
+
+### 🎯 Areas I'm Interested In
+
+- Cyber Security
+- Artificial Intelligence
+- Machine Learning
+- Full Stack Development
+- Data Structures & Algorithms
+- Software Engineering
+
+### 🚀 Projects
+
+Here are some projects I've worked on:
+
+**1. MailShield AI**
+- An AI-powered email threat detection platform.
+- Helps identify suspicious and phishing emails.
+- Includes risk analysis and forensic intelligence.
+
+**2. Smart Placement Portal**
+- A platform focused on simplifying placement-related activities.
+
+I'm continuously working on new projects and improving my existing ones.
+
+**3. Hotel Test & Rest**
+- A hotel and restaurant management project.
+- Designed to provide a simple and user-friendly experience.
+  
+### 🏆 Achievements
+
+- 🥇 Smart India Hackathon (SIH) Internal Winner.
+- 💡 Worked on innovative problem-solving projects.
+- 💻 Regularly practice coding problems.
+
+### 📈 What I'm Working On
+
+- Improving my DSA and coding skills.
+- Learning more about Cyber Security.
+- Exploring new development technologies.
+- Building practical projects.
+- Preparing myself for future opportunities in the tech industry.
+
+### 🤝 Let's Connect
+
+- LinkedIn: [Sapna Kumari](https://www.linkedin.com/in/sapna-kumari-51bb9134a)
+- GitHub: [My GitHub Profile](https://github.com/)
+
+---
+
+*Learning something new every day and getting better one step at a time.* 🌱

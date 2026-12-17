@@ -112,6 +112,9 @@ I'm continuously working on new projects and improving my existing ones.
 
 ### 🏆 GitHub Trophies
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=codewithsapna&theme=tokyonight&no-frame=true&margin-w=10)v
+![Trophies](https://github-profile-trophy.vercel.app/?username=codewithsapna&theme=tokyonight&no-frame=true&margin-w=10)
 
+---
+
+*Learning something new every day and getting better one step at a time.* 🌱
 *Learning something new every day and getting better one step at a time.* 🌱

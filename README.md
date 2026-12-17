@@ -104,7 +104,7 @@ I'm continuously working on new projects and improving my existing ones.
 
 ### 📈 My Contribution Graph
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=codewithsapna&theme=tokyo-night&hide_border=true)
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=codewithsapna&theme=tokyo-night)
 
 ### 👀 Profile Visitors
 
@@ -112,8 +112,8 @@ I'm continuously working on new projects and improving my existing ones.
 
 ### 🏆 GitHub Trophies
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=codewithsapna&theme=tokyonight&no-frame=true&margin-w=10)
+![Trophies](https://github-profile-trophy.vercel.app/?username=codewithsapna&theme=tokyonight&no-frame=true)
 
 ---
 
-*Learning something new every day and getting better one step at a time.* 🌱
+*Learning something new every day!* 🌱

@@ -113,3 +113,4 @@ I'm continuously working on new projects and improving my existing ones.
 ### 🏆 GitHub Trophies
 
 ![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=codewithsapna&theme=tokyonight)
+![Test Image](https://placehold.co/300x100/png)
